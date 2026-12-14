@@ -4,7 +4,13 @@ Simulação interativa do autômato celular de Conway. A evolução das células
 
 O visor usa um canvas de 80 × 50 pixels: cada célula ocupa exatamente um pixel, ampliado no navegador sem suavização. Linhas guia marcam as células. A interface tem tema escuro inspirado em um Tamagotchi, com tela LCD monocromática.
 
+## Demonstração
+
 **[Acessar a demonstração online](https://trabalholfa.vercel.app/)**
+
+| Canhão de Gosper | Simulação em execução | Pulsar com zoom de 3× |
+| --- | --- | --- |
+| [![Canhão de Gosper na geração inicial](docs/imagens/01-canhao-de-gosper.jpg)](docs/imagens/01-canhao-de-gosper.jpg) | [![Canhão de Gosper em execução](docs/imagens/02-simulacao-em-execucao.jpg)](docs/imagens/02-simulacao-em-execucao.jpg) | [![Oscilador Pulsar com zoom de 3×](docs/imagens/03-pulsar-com-zoom.jpg)](docs/imagens/03-pulsar-com-zoom.jpg) |
 
 ## Executar
 

@@ -4,6 +4,8 @@ Simulação interativa do autômato celular de Conway. A evolução das células
 
 O visor usa um canvas de 80 × 50 pixels: cada célula ocupa exatamente um pixel, ampliado no navegador sem suavização. Linhas guia marcam as células. A interface tem tema escuro inspirado em um Tamagotchi, com tela LCD monocromática.
 
+**[Acessar a demonstração online](https://trabalholfa.vercel.app/)**
+
 ## Executar
 
 Requer Node.js 18 ou superior e um navegador com WebGL 2. Não há dependências para instalar.

@@ -10,7 +10,7 @@ O visor usa um canvas de 80 × 50 pixels: cada célula ocupa exatamente um pixel
 
 <https://trabalholfa.vercel.app/>
 
-[Assistir ao vídeo da aplicação (MP4)](docs/videos/game-of-life-webgl.mp4)
+https://github.com/user-attachments/assets/3c226c41-c160-4e4b-9a13-71a038cafa91
 
 | Canhão de Gosper | Simulação em execução | Pulsar com zoom de 3× |
 | --- | --- | --- |

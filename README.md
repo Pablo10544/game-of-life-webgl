@@ -6,7 +6,7 @@ O visor usa um canvas de 80 × 50 pixels: cada célula ocupa exatamente um pixel
 
 ## Demonstração
 
-**[Acessar a demonstração online](https://trabalholfa.vercel.app/)**
+<https://trabalholfa.vercel.app/>
 
 | Canhão de Gosper | Simulação em execução | Pulsar com zoom de 3× |
 | --- | --- | --- |
